@@ -7,7 +7,7 @@ Step 1: Spend first 20 Minutes just thinking i.e. finding the problems, requirem
 
 Step 2: Spend antoher 10 minutes writing your own pseducode for each bullet point and or combined bullet points.
 
-Step3: Spend antoehr 10 minutes Google for each bulletpoint and mark favourite in stackoveflow, if it's in blog, add them to bookmarks or save link in google keepnotes.
+Step3: Spend antoehr 10 minutes Google for each bulletpoint and mark favourite in stackoveflow, if it's in blog, add them to bookmarks or save link in google keepnotes for reference.
 
 Step4: Spend another 10 minutes writing a block of code in IDE(Android Studio). It could be couple of methods or adding fewlines code in your existing class. 
 
@@ -37,3 +37,27 @@ Lets start of thinking what I am gonna do first and what's the porpose of doing 
 thats' what I break down the problem in a yes/no or short questions
 
 White paper solution.
+•Google Play services availability Check, 
+•Update Google play Service if it is old or not available
+•Dialog Creation of GoogleApiClient and its callbacks connected, disconnected etc.
+•Stopping and releasing resources for location updates 
+•Handling Location permission scenarios 
+•Checking Location services are On or Off 
+•Getting lastknown location is not so easy either
+•Fallback to last known location if not getting location after certain duration
+
+Now Step 2 Starts:
+If isGooglePlayServicesAvailable
+YES                  NO ->Create dialog to call back either to update if its old and or download   
+ ->            
+IsGooglePlayServiceON
+YES
+->
+CHECK CONNECTION
+IF isConnected 
+CHECK Permission
+IF isPermitted
+START
+Fetching location and storing local database
+
+Step 3: 
