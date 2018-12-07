@@ -1,0 +1,39 @@
+Welcome to the YarshatechAndroidDevelopment wiki!
+# YarshatechAndroidDevelopment
+This repository describes about modern tools and technologies used for native android app development and expose to future technologies especially AI
+
+- What an hour like coding starts:
+Step 1: Spend first 20 Minutes just thinking i.e. finding the problems, requirements, costing(testing and maintainability, network-resources, storage trade-offs, performance, memory leaks) and outcomes then outline possible solutions in white-paper.
+
+Step 2: Spend antoher 10 minutes writing your own pseducode for each bullet point and or combined bullet points.
+
+Step3: Spend antoehr 10 minutes Google for each bulletpoint and mark favourite in stackoveflow, if it's in blog, add them to bookmarks or save link in google keepnotes.
+
+Step4: Spend another 10 minutes writing a block of code in IDE(Android Studio). It could be couple of methods or adding fewlines code in your existing class. 
+
+Step5: Spend last 10 minutes run the code and list all the errors. You aint getting the output now. Itz time to analyze the errors and fix them.
+
+Thats it ! Your one hour finished. 
+
+Let me take you through the steps:
+
+Imagine you would like to implement GPS tracking of location in your android device from your app. You would like to do it programmatically and fetch the location data and save those data to the server for later use. 
+
+Hmmm ! 
+Lets start of thinking what I am gonna do first and what's the porpose of doing this. Let me explain you ! First find the problem or requirement. In this above case, the requirement is track user based on latitude and longitude every second and fetch the data in local database e.i. Tbl_Location (SQLite table) and push the relevant location address to the server in background. Let's find out possible problems 
+1. What else if device gps is turned off?
+2. What else if permission is not allowed?
+3. What else if outdated googleplay services is currently used?
+4. What else if mobile is switched off and and switched on frequently?
+5. What else device does not have enough RAM?
+6. What else user stays in one location for hours and hours?
+7. What about storing latitude and longitude in the table and the data is full within 24 hours? 
+8. How often do I need to push the data to server in background?
+9. What data do I need to push to the server?
+10 Do I need to notify user when location changed or stays for long time in same place?
+11. Do I need to save past data for months and months or delete previous data after pushed back to server?
+........
+
+thats' what I break down the problem in a yes/no or short questions
+
+White paper solution.
