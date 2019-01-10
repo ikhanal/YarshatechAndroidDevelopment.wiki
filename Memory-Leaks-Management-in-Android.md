@@ -23,6 +23,6 @@ How Memory Leaks can happen if `try{} catch(){}` is not used properly.
                                                                          java.lang.Throwable: Explicit termination method 'end' not called`
 
 
-How did this above scenario happened
+How did this above scenario happen?
 
 
