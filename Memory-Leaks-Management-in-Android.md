@@ -14,4 +14,10 @@ For example
 Or
 `response.raw().body().close(); `
 
+How Memory Leaks can happen if `try{} catch(){}` is not used properly.
+
+` A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+                                                                         java.lang.Throwable: Explicit termination method 'end' not called`
+
+
 
